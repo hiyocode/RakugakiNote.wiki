@@ -71,4 +71,8 @@ Karabinerインストール後 `~/.config/karabiner/assets/complex_modifications
 }
 
 ```
+上記の追加後、Karabiner-Elementsの `Complex Modifications` の `Add rule` から適用できる
 
+## 参考リンク
+* [karabiner.json Reference Manual - Karabiner - Software for macOS](https://pqrs.org/osx/karabiner/json.html)
+* [Karabiner-Elementsの設定項目をまとめました - Qiita](https://qiita.com/s-show/items/a1fd228b04801477729c)
