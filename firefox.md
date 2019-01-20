@@ -12,7 +12,7 @@
 
 ## S3.Translator
 * http://www.s3blog.org/s3translator.html
-* [https://support.mozilla.org/ja/kb/how-add-translate-feature-firefox:title] で紹介されている翻訳系のアドオンで最も高性能（現在は
-[https://addons.mozilla.org]からは直接インストールできない）
+* https://support.mozilla.org/ja/kb/how-add-translate-feature-firefox で紹介されている翻訳系のアドオンで最も高性能（現在は
+https://addons.mozilla.org からは直接インストールできない）
     * ポップアップ内で翻訳対象文の再編集や言語切替ができる部分が他のアドオンには無い機能
-    * インストール方法は [http://www.s3blog.org/s3gt.html#comment.5868] 参照
+    * インストール方法は http://www.s3blog.org/s3gt.html#comment.5868 参照
