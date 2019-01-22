@@ -4,6 +4,11 @@
 * この機能のためにFirefoxを使っていると言っても過言ではないほど必須なアドオン
 * 他ブラウザでは実現できない高度な横タブ設定ができる
 
+# 検索系
+## {find+}
+* https://addons.mozilla.org/ja/firefox/addon/brandon1024-find/
+* Webページ内の検索を正規表現で実行できるアドオン
+
 # その他
 ## Format Link
 * https://addons.mozilla.org/ja/firefox/addon/format-link3/
